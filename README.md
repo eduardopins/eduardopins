@@ -1,23 +1,21 @@
-## Olá, Eu sou o Eduardo Pins e Estou Iniciando na área de Desenvolvimento Front-End!
+# Hi, I'm Eduardo Pins 👋
 
-<div align="center">
-  <a href="https://github.com/eduardopins">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=eduardopins&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardopins&layout=compact&langs_count=7&theme=dark"/>
-  
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-</div>
-  
-  ##
-  <a href="https://www.instagram.com/duh_pins14/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:eduardopins@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https:https://www.linkedin.com/in/eduardo-pins-2ba8a4223/?trk=nav_responsive_tab_profile_pic" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+I'm an **Information Systems student** with professional experience in **healthcare billing and operations**.
 
-  ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+I'm currently building projects and improving my skills in **Healthcare Tech, Automation and Data**.
+
+## Currently learning
+
+`Python` · `SQL` · `Databases` · `Git` · `APIs` · `Power BI`
+
+## Featured projects
+
+* 🏥 **Healthcare Operations Platform** — healthcare workflows and operational management
+* 📄 **Medical Document Automation** — OCR and document processing with Python
+* 🏃 **Running Performance Platform** — running activities, performance and analytics
+* 💰 **Personal Finance Platform** — household financial management
+
+## Contact
+
+📧 [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/eduardo-pins-2ba8a4223/)
