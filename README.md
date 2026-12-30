@@ -1,21 +1,37 @@
-# Hi, I'm Eduardo Pins 👋
+# Eduardo Pins
 
-I'm an **Information Systems student** with professional experience in **healthcare billing and operations**.
+> 🇧🇷 Auxiliar de faturamento em clínica de oncologia, estudante de Sistemas de Informação e em transição para Análise de Dados e BI. Aqui estão os projetos em que aplico Python, SQL e automação a problemas reais de saúde.
 
-I'm currently building projects and improving my skills in **Healthcare Tech, Automation and Data**.
+Billing assistant at an oncology clinic and Information Systems student, moving into **data analysis and BI**.
 
-## Currently learning
+My day job is healthcare billing and purchasing, and the spreadsheets that hold it all together. That is where my interest in data comes from. Most of my projects start from a repetitive task I wanted to stop doing by hand.
 
-`Python` · `SQL` · `Databases` · `Git` · `APIs` · `Power BI`
+## What I work with
 
-## Featured projects
+- **Data:** SQL, Excel, Power BI (learning)
+- **Automation:** Python, OCR with Tesseract, regular expressions
+- **Web:** JavaScript, TypeScript, Next.js, Supabase, PostgreSQL
+- **Tools:** Git, GitHub, Vercel
 
-* 🏥 **Healthcare Operations Platform** — healthcare workflows and operational management
-* 📄 **Medical Document Automation** — OCR and document processing with Python
-* 🏃 **Running Performance Platform** — running activities, performance and analytics
-* 💰 **Personal Finance Platform** — household financial management
+## Featured project
+
+### [Medical Document Automation](https://github.com/eduardopins/medical-document-automation)
+
+The clinic's scanner names every patient visit form `scan_0001.pdf`. This tool reads each form, finds the patient's name and visit date, and renames the file. Anything it cannot read safely goes to a review folder instead of getting a wrong name. It also extracts structured fields from scanned reports.
+
+Python · Tesseract OCR · pytest (29 tests)
+
+At work I also designed and built an internal management system that the whole clinic uses every day. It is private, since it holds clinic data.
+
+## Education
+
+- B.Sc. in Information Systems, Anhanguera (2026 to 2029, in progress)
 
 ## Contact
 
-📧 [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
-💼 [LinkedIn](https://www.linkedin.com/in/eduardo-pins-2ba8a4223/)
+[LinkedIn](https://www.linkedin.com/in/eduardo-pins-2ba8a4223/) · [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardopins/eduardopins/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/eduardopins/eduardopins/output/snake.svg">
+</picture>
