@@ -6,8 +6,6 @@ Billing assistant at an oncology clinic and Information Systems student, moving 
 
 My day job is healthcare billing and purchasing, and the spreadsheets that hold it all together. That is where my interest in data comes from. Most of my projects start from a repetitive task I wanted to stop doing by hand.
 
-![670 running activities modeled in SQL, 29 automated tests, 1 internal system in daily use; code by language](dashboard.svg)
-
 ## What I work with
 
 - **Data:** SQL, Excel, Power BI (learning)
