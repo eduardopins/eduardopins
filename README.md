@@ -34,10 +34,10 @@ Python · Tesseract OCR · pytest (29 tests)
   - reports by period, insurance price tables and an audit log of who changed what
 - Next.js, TypeScript, PostgreSQL (Supabase) with row-level security and 235 database migrations, built with AI-assisted development. The code is private because it holds patient data.
 
-### Nuclio Sistemas · co-founder
+### [Nuclio Sistemas](https://nucliosistemas.com.br) · co-founder
 Management software for specific kinds of small business, started with a friend and built with AI-assisted development.
 
-**Nuclio Auto**, for used-car dealerships, is in testing with its first five modules: inventory with photos and expenses, customers and negotiations, sales with trade-in and financing, commissions and receipts, accounts payable and receivable with the real profit of each car, and a public showroom page for each dealership. One system serves every store, and the database itself keeps each store's data isolated (row-level security).
+**[Nuclio Auto](https://nucliosistemas.com.br)**, for used-car dealerships, is live with a 30-day free trial. It covers inventory with photos and expenses, customers and negotiations, sales with trade-in and financing, commissions and receipts, accounts payable and receivable with the real profit of each car, and a public showroom page for each dealership. One system serves every store, and the database itself keeps each store's data isolated (row-level security).
 
 Next.js · TypeScript · PostgreSQL (Supabase) · Vercel
 
