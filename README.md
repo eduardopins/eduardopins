@@ -1,6 +1,6 @@
 # Eduardo Pins
 
-> 🇧🇷 Auxiliar de faturamento em clínica de oncologia, estudante de Sistemas de Informação e em transição para Análise de Dados e BI. Aqui estão os projetos em que aplico Python, SQL e automação a problemas reais de saúde.
+> **Em português:** Auxiliar de faturamento em clínica de oncologia, estudante de Sistemas de Informação e em transição para Análise de Dados e BI. Aqui estão os projetos em que aplico Python, SQL e automação a problemas reais de saúde.
 
 Billing assistant at an oncology clinic and Information Systems student, moving into **data analysis and BI**.
 
@@ -29,7 +29,7 @@ At work I also designed and built an internal management system that the whole c
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/eduardo-pins-2ba8a4223/) · [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/eduardo-pins/) · [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardopins/eduardopins/output/snake-dark.svg">
