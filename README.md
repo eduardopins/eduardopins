@@ -6,6 +6,8 @@ Billing assistant at an oncology clinic and Information Systems student, moving 
 
 My day job is healthcare billing and purchasing, and the spreadsheets that hold it all together. That is where my interest in data comes from. Most of my projects start from a repetitive task I wanted to stop doing by hand.
 
+![670 running activities modeled in SQL, 29 automated tests, 1 internal system in daily use; code by language](dashboard.svg)
+
 ## What I work with
 
 - **Data:** SQL, Excel, Power BI (learning)
@@ -30,8 +32,3 @@ At work I also designed and built an internal management system that the whole c
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/eduardo-pins/) · [eduardopins@gmail.com](mailto:eduardopins@gmail.com)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardopins/eduardopins/output/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/eduardopins/eduardopins/output/snake.svg">
-</picture>
